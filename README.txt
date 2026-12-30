@@ -1,6 +1,7 @@
 OUR LITTLE DATE — SETUP GUIDE
 
 
+
 FILES
 - index.html: the website (includes the personal note, YES/NO interaction and date planner)
 - Code.gs: Google Apps Script that saves submissions into your Google Sheet
