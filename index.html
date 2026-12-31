@@ -52,7 +52,7 @@ label{font-size:.9rem;color:#855b6b;font-weight:650}input,select,textarea{width:
 <section class="paper hidden" id="thanks"><div style="text-align:center;padding:25px 0"><div class="lily">🌸</div><div class="cat">😻</div><div class="eyebrow">it's a date!</div><h2>Can't wait, Arya!</h2><p class="sub">Your date idea has been sent to Anshul. Here's to a lovely little memory together. ♡</p><div class="cat">🐾 💗 🐾</div><p class="footer">made with love by Anshul</p></div></section>
 </main>
 <script>
-const GOOGLE_SCRIPT_URL="https://script.google.com/macros/s/AKfycbwYeA6Tv9GB5lImc5VhZxRFcHD4_D330ImPF-8ERu8FpbRFLK2GIaSq3pF7UFIUdcSaBw/exec";
+const GOOGLE_SCRIPT_URL="https://script.google.com/macros/s/AKfycbyoNTmqHtY7gbgs7Yr-dIKl8xdzO3kEeLtl0_jb3VLuRGbWAboM7Ra_7O2TmMNX-Rvmgg/exec";
 const pages=["proposal","notePage","planner","thanks"];
 function showPage(id){pages.forEach(p=>document.getElementById(p).classList.toggle("hidden",p!==id));window.scrollTo({top:0,behavior:"smooth"});}
 let scale=1;document.getElementById("noBtn").addEventListener("click",()=>{scale=Math.min(scale+.22,3.4);document.getElementById("yesBtn").style.transform=`scale(${scale})`;document.getElementById("tease").textContent=scale>2.5?"The YES button is practically asking now! 😹💗":"Are you sure? Look how big YES is getting! 🙈";});
